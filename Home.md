@@ -1,5 +1,3 @@
-# Domain Watchdog
-
 Domain Watchdog is a standalone web application that collects open access information about domain names, helping users
 track the history and changes associated with domain names.
 
