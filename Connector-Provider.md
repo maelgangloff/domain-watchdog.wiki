@@ -5,7 +5,7 @@ gives his consent to define the legal framework in which the use of his account 
 
 ## Create a Connector
 
-![Create a Connector](https://github.com/user-attachments/assets/64b55f95-be01-4581-8659-810e36dd31f9)
+![Create a Connector](https://github.com/user-attachments/assets/b5b3d356-e7a6-45bd-bac1-60f19fed35dc)
 
 1. Choose an API Provider external to Domain Watchdog from the list of supported APIs
 2. Fill in the requested information with the data you obtained from the customer area of ​​the Provider of your choice.
