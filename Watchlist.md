@@ -16,6 +16,7 @@ possible to predict in advance which user will win the domain name. The choice i
 2. Add the domain names you want to follow
 3. Select the events for which you want to receive an email notification
 4. Optionally add a connector to try to automatically buy a domain name that becomes available
+5. Click the button to create your Watchlist. Congratulations :tada: 
 
 It's your turn to create a Watchlist!
 
