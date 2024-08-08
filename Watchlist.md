@@ -7,3 +7,22 @@ connector provider's API.
 
 Note: If the same domain name is present on several Watchlists, on the same principle as the raise condition, it is not
 possible to predict in advance which user will win the domain name. The choice is left to chance.
+
+## Create a Watchlist
+
+![Create a Watchlist](https://github.com/user-attachments/assets/be33aaf1-1ea4-4534-a567-dea254253f76)
+
+1. Choose a name for your Watchlist and find it more easily
+2. Add the domain names you want to follow
+3. Select the events for which you want to receive an email notification
+4. Optionally add a connector to try to automatically buy a domain name that becomes available
+
+It's your turn to create a Watchlist!
+
+## Limitations
+
+Depending on the instance configuration, there are several limitations to frame user behavior:
+- `LIMIT_MAX_WATCHLIST` : Maximum number of Watchlists that can be created
+- `LIMIT_MAX_WATCHLIST_DOMAINS` : Maximum number of domain names for each Watchlist
+
+At this time, it is not possible to add domain names that are not yet known to Domain Watchdog. If you encounter an error, please search for the domain names one by one and then add them to your Watchlist.
