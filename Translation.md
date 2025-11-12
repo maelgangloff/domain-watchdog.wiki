@@ -1,4 +1,4 @@
-The project is translated into several languages ​​to allow as many people as possible to easily understand the interface.
+The project is translated into several languages ​to allow as many people as possible to easily understand the interface.
 Feel free to contribute and add a translation if you wish!
 
 The current status of the translation is given below.
